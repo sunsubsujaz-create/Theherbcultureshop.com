@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Herb Culture Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo.png" alt="The Herb Culture Shop logo" class="logo" />
+        <div>
+          <h1>theherbcultureshop</h1>
+          <p class="tagline">Cultivate health — naturally</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#founder">Founder</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Organic herbs, handcrafted remedies, plant wisdom</h2>
+          <p>Hand-picked herbal blends, teas, tinctures and sustainable plant-care essentials. Founded by Jabez to reconnect people with nature.</p>
+          <a class="btn" href="#shop">Shop Bestsellers</a>
+        </div>
+        <div class="hero-art">
+          <img src="logo.png" alt="Leaf logo" />
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="section container">
+      <h3>Featured Products</h3>
+      <div class="products-grid">
+        <article class="product">
+          <h4>Calming Chamomile Tea</h4>
+          <p class="price">₹299</p>
+          <p class="muted">A soothing blend for restful nights.</p>
+        </article>
+        <article class="product">
+          <h4>Immunity Tincture</h4>
+          <p class="price">₹499</p>
+          <p class="muted">Concentrated elderberry & herb blend.</p>
+        </article>
+        <article class="product">
+          <h4>Home Grow Kit</h4>
+          <p class="price">₹799</p>
+          <p class="muted">Everything to start your herb garden.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container">
+        <h3>About The Herb Culture Shop</h3>
+        <p>The Herb Culture Shop curates high-quality herbs and plant-based remedies with an emphasis on sustainability, transparency, and community education.</p>
+      </div>
+    </section>
+
+    <section id="founder" class="section container">
+      <h3>Founder</h3>
+      <div class="founder">
+        <img src="logo.png" alt="Founder mark" class="founder-photo" />
+        <div>
+          <h4>Jabez</h4>
+          <p>Jabez founded The Herb Culture Shop to share traditional plant wisdom and make natural remedies accessible.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container contact-grid">
+        <div>
+          <h3>Contact</h3>
+          <p><strong>Email:</strong> hello@theherbcultureshop.example</p>
+          <p><strong>Phone:</strong> +91 98765 43210</p>
+        </div>
+        <form class="contact-form" onsubmit="submitForm(event)">
+          <label>Name<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© theherbcultureshop — Founded by Jabez</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
